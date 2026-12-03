@@ -4,7 +4,7 @@
 
 namespace TEC\Common\Composer\Autoload;
 
-class ComposerStaticInit7b67e54bfeb45069cbcb441a55907cde
+class ComposerStaticInita70b82856f3958049ed6513505be382d
 {
     public static $prefixLengthsPsr4 = array (
         'T' =>
@@ -936,9 +936,9 @@ class ComposerStaticInit7b67e54bfeb45069cbcb441a55907cde
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit7b67e54bfeb45069cbcb441a55907cde::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit7b67e54bfeb45069cbcb441a55907cde::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit7b67e54bfeb45069cbcb441a55907cde::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInita70b82856f3958049ed6513505be382d::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInita70b82856f3958049ed6513505be382d::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInita70b82856f3958049ed6513505be382d::$classMap;
 
         }, null, ClassLoader::class);
     }

@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'the-events-calendar/the-events-calendar',
-        'pretty_version' => 'dev-release/M26.raichu',
-        'version' => 'dev-release/M26.raichu',
-        'reference' => '099224fa77115076d5953d99d36c9f6ea87d6dd3',
+        'pretty_version' => 'dev-release/M26.tangela',
+        'version' => 'dev-release/M26.tangela',
+        'reference' => '3d20fe111c1a5478fdd777accb347233935f7af4',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -11,9 +11,9 @@
     ),
     'versions' => array(
         'the-events-calendar/the-events-calendar' => array(
-            'pretty_version' => 'dev-release/M26.raichu',
-            'version' => 'dev-release/M26.raichu',
-            'reference' => '099224fa77115076d5953d99d36c9f6ea87d6dd3',
+            'pretty_version' => 'dev-release/M26.tangela',
+            'version' => 'dev-release/M26.tangela',
+            'reference' => '3d20fe111c1a5478fdd777accb347233935f7af4',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
